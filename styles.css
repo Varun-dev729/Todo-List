@@ -1,0 +1,26 @@
+body {
+  background:linear-gradient(to right, rgb(112, 112, 238), rgb(92, 250, 64), rgb(255, 59, 209) )
+   
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.header{
+  color: rgb(255, 0, 0);
+}
+
+ul{
+  background: rgb(119, 201, 255);
+}
+
+.completed{
+  color: rgb(9, 255, 0);
+
+}
+
+.list-group-item{
+  background-color:rgb(208, 255, 253);
+}
